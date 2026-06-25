@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-terracotta: #B35A38;
+  --color-terracotta-dark: #984B2E;
+  --color-terracotta-light: #C66D4A;
+  --color-terracotta-soft: #FBF1ED;
+  --color-gold: #D1BC8A;
+  --color-gold-dark: #C0A976;
+  --color-gold-light: #E2CE9F;
+  --color-gold-soft: #F9F6EE;
+  --color-cream: #FDFCF7;
+  --color-cream-dark: #F5F2E9;
+  --color-charcoal: #2A2421;
+  --color-stone-muted: #6B625E;
+  
+  --shadow-card-shadow: 0 4px 20px rgba(179,90,56,0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FDFCF7;
+  color: #2A2421;
+  font-family: var(--font-sans);
+}
+
+/* Fallback class or custom utility for custom card shadow */
+.card-shadow {
+  box-shadow: var(--shadow-card-shadow);
+}

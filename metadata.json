@@ -1,0 +1,6 @@
+{
+  "name": "Modular Kitchen & Wardrobes",
+  "description": "Premium modular kitchens, custom wardrobes, bookshelves, and study tables designed with expert craft and end-to-end execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
